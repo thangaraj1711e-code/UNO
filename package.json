@@ -1,0 +1,22 @@
+{
+  "name": "uno-mobile-multiplayer",
+  "version": "1.0.0",
+  "description": "Real-time mobile-first multiplayer UNO card game with React, Tailwind CSS, Express, and Socket.IO",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n SERVER,CLIENT -c cyan,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "node server/server.js",
+    "test": "node --test server/test/engine.test.js",
+    "cap:sync": "npm run cap:sync --prefix client",
+    "cap:sync:all": "npm run cap:sync:all --prefix client",
+    "cap:android": "npm run cap:android --prefix client",
+    "cap:ios": "npm run cap:ios --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "appId": "com.unoparty.mobile",
+  "appName": "UNO Party",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "ios": {
+    "contentInset": "never"
+  },
+  "android": {
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#070b14"
+    }
+  }
+}

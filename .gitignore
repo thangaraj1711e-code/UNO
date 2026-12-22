@@ -1,0 +1,8 @@
+node_modules/
+client/dist/
+client/android/.gradle/
+client/android/build/
+client/android/app/build/
+client/ios/App/Pods/
+.DS_Store
+*.log
